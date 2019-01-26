@@ -21,4 +21,4 @@ Welcome to the Jsdb wiki!
 4. [Client Console]()
 5. [Integrations with high-level programming languages]()
 6. [Replication]()
-7. [Data balancing]()
+7. [Data balancing between multiple instances]()
